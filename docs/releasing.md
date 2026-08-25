@@ -74,6 +74,7 @@ After the tap exists, validate the formula locally before pushing it:
 
 ```sh
 brew tap givemethatsewon/tap
+brew trust --formula givemethatsewon/tap/mdview
 cp "$release_dir/mdview.rb" \
   "$(brew --repository givemethatsewon/tap)/Formula/mdview.rb"
 brew install --formula givemethatsewon/tap/mdview
@@ -85,13 +86,8 @@ Users will then install with:
 
 ```sh
 brew tap givemethatsewon/tap
+brew trust --formula givemethatsewon/tap/mdview
 brew install mdview
-```
-
-The equivalent one-line installation is:
-
-```sh
-brew install givemethatsewon/tap/mdview
 ```
 
 Users without Homebrew or Go can install the checksum-verified release binary:

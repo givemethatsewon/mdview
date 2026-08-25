@@ -24,10 +24,12 @@ Source: [examples/showcase.md](examples/showcase.md)
 
 ```sh
 brew tap givemethatsewon/tap
+brew trust --formula givemethatsewon/tap/mdview
 brew install mdview
 ```
 
-Or install directly with `brew install givemethatsewon/tap/mdview`.
+Homebrew requires explicit trust for formulae from non-official taps. The
+command above trusts only `mdview`, not every formula in the tap.
 
 ### Installer
 

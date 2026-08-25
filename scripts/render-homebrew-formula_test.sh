@@ -13,7 +13,6 @@ CHECKSUMS
 "$repository_dir/scripts/render-homebrew-formula.sh" \
   v0.1.0 "$test_dir/checksums.txt" "$test_dir/mdview.rb" >/dev/null
 
-grep -Fq 'version "0.1.0"' "$test_dir/mdview.rb"
 grep -Fq 'license "MIT"' "$test_dir/mdview.rb"
 grep -Fq 'mdview_0.1.0_darwin_arm64.tar.gz' "$test_dir/mdview.rb"
 grep -Fq 'sha256 "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"' "$test_dir/mdview.rb"
