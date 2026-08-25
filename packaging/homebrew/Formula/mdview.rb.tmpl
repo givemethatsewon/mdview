@@ -1,0 +1,30 @@
+# typed: false
+# frozen_string_literal: true
+
+# This file is generated from release checksums. Do not edit it by hand.
+
+class Mdview < Formula
+  desc "Render Markdown with inline local images in iTerm2"
+  homepage "https://github.com/givemethatsewon/mdview"
+  version "__VERSION__"
+  license "MIT"
+
+  depends_on :macos
+
+  if Hardware::CPU.arm?
+    url "https://github.com/givemethatsewon/mdview/releases/download/v__VERSION__/mdview___VERSION___darwin_arm64.tar.gz"
+    sha256 "__DARWIN_ARM64_SHA256__"
+  else
+    url "https://github.com/givemethatsewon/mdview/releases/download/v__VERSION__/mdview___VERSION___darwin_amd64.tar.gz"
+    sha256 "__DARWIN_AMD64_SHA256__"
+  end
+
+  def install
+    bin.install "mdview"
+  end
+
+  test do
+    (testpath/"test.md").write "# Homebrew\n\nInstalled with **brew**.\n"
+    assert_match "Homebrew", shell_output("#{bin}/mdview #{testpath}/test.md")
+  end
+end

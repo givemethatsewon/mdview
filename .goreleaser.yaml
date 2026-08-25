@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/goreleaser/goreleaser/v2.17.1/www/docs/static/schema.json
+version: 2
+
+project_name: mdview
+
+builds:
+  - id: mdview
+    main: .
+    binary: mdview
+    env:
+      - CGO_ENABLED=0
+    goos:
+      - darwin
+    goarch:
+      - arm64
+      - amd64
+    mod_timestamp: "{{ .CommitTimestamp }}"
+    flags:
+      - -trimpath
+    ldflags:
+      - -s -w
+
+archives:
+  - id: archives
+    ids:
+      - mdview
+    formats:
+      - tar.gz
+    name_template: "mdview_{{ .Version }}_{{ .Os }}_{{ .Arch }}"
+    files:
+      - none*
+
+checksum:
+  name_template: "mdview_{{ .Version }}_checksums.txt"
+  algorithm: sha256
+
+release:
+  draft: true

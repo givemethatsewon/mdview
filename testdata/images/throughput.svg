@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420">
+  <rect width="900" height="420" rx="24" fill="#0f172a"/>
+  <text x="54" y="64" fill="#f8fafc" font-family="Helvetica, Arial, sans-serif" font-size="30" font-weight="700">Throughput by concurrency</text>
+  <text x="54" y="96" fill="#94a3b8" font-family="Helvetica, Arial, sans-serif" font-size="17">Requests per second · 30 second runs</text>
+  <line x1="92" y1="330" x2="842" y2="330" stroke="#334155" stroke-width="2"/>
+  <line x1="92" y1="132" x2="92" y2="330" stroke="#334155" stroke-width="2"/>
+  <polyline points="120,302 338,252 556,164 774,151" fill="none" stroke="#34d399" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#a7f3d0" stroke="#0f172a" stroke-width="5">
+    <circle cx="120" cy="302" r="12"/>
+    <circle cx="338" cy="252" r="12"/>
+    <circle cx="556" cy="164" r="12"/>
+    <circle cx="774" cy="151" r="12"/>
+  </g>
+  <g fill="#cbd5e1" font-family="Helvetica, Arial, sans-serif" font-size="19">
+    <text x="113" y="366">1</text>
+    <text x="331" y="366">4</text>
+    <text x="549" y="366">8</text>
+    <text x="761" y="366">16</text>
+  </g>
+  <text x="674" y="130" fill="#6ee7b7" font-family="Helvetica, Arial, sans-serif" font-size="21" font-weight="700">8,940 req/s</text>
+</svg>
