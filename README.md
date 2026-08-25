@@ -20,9 +20,6 @@ Source: [examples/showcase.md](examples/showcase.md)
 
 ## Install
 
-v0.1.0 distribution is prepared but has not been published yet. The following
-commands become available after the GitHub Release and personal tap are public.
-
 ### Homebrew
 
 ```sh
