@@ -1,5 +1,9 @@
 # mdview
 
+<p align="center">
+  <img src="assets/mdview-logo.png" width="144" alt="mdview logo">
+</p>
+
 `mdview` renders Markdown beautifully in iTerm2, including local images at their exact positions in the document.
 
 ```sh
